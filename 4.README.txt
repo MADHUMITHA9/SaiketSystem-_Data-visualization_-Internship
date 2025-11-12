@@ -1,0 +1,36 @@
+Saiket Systems - Data Visualization Internship
+
+Intern Name: Madhumitha G
+Internship Period: 06/11/2025 – 06/12/2025
+Position: Data Visualization Intern
+
+✅ Completed Tasks:
+1. Task 1 - Data Overview and Simple Sorting
+2. Task 2 - Churn Count Visualization
+3. Task 3 - Monthly Charges Distribution
+4. Task 4 - Churn Rates by Gender
+5. Task 5 - Heatmap for Monthly Charges and Tenure Interaction
+
+🛠️ Tools Used:
+- Python
+- Jupyter Notebook
+- Libraries: Pandas, Matplotlib, Seaborn
+
+📊 Description:
+This internship focused on analyzing telecom customer churn data.
+The goal was to find useful insights using data visualization techniques
+like bar charts, histograms, and heatmaps.
+
+Each task focused on understanding churn behavior,
+comparing patterns across gender, and visualizing how tenure
+and monthly charges affect customer churn.
+
+📁 Files Included:
+- MadhumithaG_Saiket_DataVisualization_Final.ipynb
+- Telco_Customer_Churn_Dataset.csv
+- Output_Screenshots folder (charts and plots)
+- This README.txt file
+
+📅 Submission Details:
+Submitted to: Saiket Systems
+Submission Date: (9/11/2025)
